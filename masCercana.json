@@ -1,0 +1,42 @@
+[
+  {
+    "centro_titularidad":"PRIVADO",
+    "centro_codigo":"28000698",
+    "direccion_coor_x":445505,
+    "direccion_coor_y":4484772,
+    "x_mean":439602.9362934363,
+    "y_mean":4476838.7548262551,
+    "distEuclideana":4498370.5,
+    "masCentrica":1
+  },
+  {
+    "centro_titularidad":"PRIVADO CONCERTADO",
+    "centro_codigo":"28000157",
+    "direccion_coor_x":468895,
+    "direccion_coor_y":4481221,
+    "x_mean":440264.7489361702,
+    "y_mean":4474293.5808510641,
+    "distEuclideana":4495902.0,
+    "masCentrica":1
+  },
+  {
+    "centro_titularidad":"P\u00daBLICO",
+    "centro_codigo":"28000029",
+    "direccion_coor_x":458832,
+    "direccion_coor_y":4487797,
+    "x_mean":440157.3842874543,
+    "y_mean":4474481.9439707678,
+    "distEuclideana":4496079.0,
+    "masCentrica":1
+  },
+  {
+    "centro_titularidad":"P\u00daBLICO-TITULARIDAD PRIVADA",
+    "centro_codigo":"28043752",
+    "direccion_coor_x":441765,
+    "direccion_coor_y":4477182,
+    "x_mean":438924.0,
+    "y_mean":4479147.0,
+    "distEuclideana":4500601.5,
+    "masCentrica":1
+  }
+]
